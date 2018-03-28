@@ -1,0 +1,5 @@
+[[ 237:33 Sale of Bonds or Notes. |237-33]]
+[[ 237:32 Short Term Notes. |237-32]]
+[[ 237:31 Borrowing Power. |237-31]]
+[[ 237:30 Funds Provided. |237-30]]
+[[ 237:29 Authority Granted. |237-29]]

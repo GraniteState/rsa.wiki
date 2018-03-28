@@ -1,0 +1,5 @@
+[[ 5:1 Department;  Secretary;  Election and Bond;  Transition. |5-1]]
+[[ 5:10 Office Fees. |5-10]]
+[[ 5:13 Commissions and Boards Functioning Within Department. |5-13]]
+[[ 5:19 Preservation. |5-19]]
+[[ 5:6 Election Items. |5-6]]

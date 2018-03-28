@@ -1,0 +1,7 @@
+[[ 21:11 Seal. |21-11]]
+[[ 21:19 Spendthrift. |21-19]]
+[[ 21:21 Land;  Real Estate. |21-21]]
+[[ 21:23 Written. |21-23]]
+[[ 21:35 Time, How Reckoned;  Days Included and Excluded. |21-35]]
+[[ 21:36 Standard Time. |21-36]]
+[[ 21:6 Resident;  Inhabitant. |21-6]]

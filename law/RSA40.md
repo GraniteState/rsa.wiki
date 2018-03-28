@@ -1,0 +1,6 @@
+[[ 40:3 Pro Tem.  |40-3]]
+[[ 40:4 Duties. |40-4]]
+[[ 40:6 Penalty for Default of Presiding Officer. |40-6]]
+[[ 40:8 Disorder. |40-8]]
+[[ 40:9 Duty of Police. |40-9]]
+[[ 40:1 Election. |40-1]]
