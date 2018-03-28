@@ -13,7 +13,7 @@
 [[ 21:24 Oath. |21-24]]
 [[ 21:26 Highway. |21-26]]
 [[ 21:27 County. |21-27]]
-[[ 21:28 Selectmen;  Town Clerk. |21-28]]
+[[ 21:28 Selectmen;  Town Clerk. |21-28]]
 [[ 21:3 Number;  Gender.  |21-3]]
 [[ 21:31 Designation of Office Title. |21-31]]
 [[ 21:35 Time, How Reckoned;  Days Included and Excluded. |21-35]]
